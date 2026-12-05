@@ -2,7 +2,7 @@
 layout: page
 title: stories
 permalink: /stories/
-description: Data journalism stories and visual explorations — the same data-science toolkit, aimed at a general audience.
+description:
 nav: true
 nav_order: 3
 display_categories: [Data Journalism, Explorations]
@@ -15,6 +15,13 @@ display_categories: [Data Journalism, Explorations]
   .story-meta { font-size: 0.8rem; color: var(--global-text-color-light); margin-bottom: 0.4rem; }
   .story-tags .badge { font-weight: 400; margin-right: 0.25rem; background: var(--global-theme-color); color: #fff; }
 </style>
+
+<div class="cv">
+  <div class="card mt-3 p-3">
+    <h3 class="card-title font-weight-medium">{{ "Me as a Storyteller"}}</h3>
+    {% include resume/measstoryteller.html %}
+  </div>
+</div>
 
 {%- assign all_stories = site.stories | sort: "date" | reverse -%}
 {%- for category in page.display_categories -%}
