@@ -4,3 +4,23 @@
 
 "PhysRev":
   url: https://journals.aps.org/
+
+"PDS":
+  url: https://www.sciencedirect.com/journal/progress-in-disaster-science
+  color: "#E9711C"
+
+"IJDRR":
+  url: https://www.sciencedirect.com/journal/international-journal-of-disaster-risk-reduction
+  color: "#C2410C"
+
+"EPJ DS":
+  url: https://epjdatascience.springeropen.com/
+  color: "#1F4E8C"
+
+"Front. Polit. Sci.":
+  url: https://www.frontiersin.org/journals/political-science
+  color: "#0B7A75"
+
+"NET-ROL":
+  url: https://www.net-rol.eu/publications
+  color: "#3B5BA9"

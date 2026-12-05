@@ -8,13 +8,6 @@ nav_order: 3
 display_categories: [Data Journalism, Explorations]
 ---
 
-<style>
-  .stories-category { margin-top: 2rem; }
-  .story-card { height: 100%; }
-  .story-card .card-img-top { object-fit: cover; height: 180px; }
-  .story-meta { font-size: 0.8rem; color: var(--global-text-color-light); margin-bottom: 0.4rem; }
-  .story-tags .badge { font-weight: 400; margin-right: 0.25rem; background: var(--global-theme-color); color: #fff; }
-</style>
 
 <div class="cv">
   <div class="card mt-3 p-3">

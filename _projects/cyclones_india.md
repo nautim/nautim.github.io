@@ -4,6 +4,7 @@ title: "Unfolding Population Resilience and Socioeconomic Disparities in Respons
 description:
 img: 
 importance: 4
+status: "Published · Progress in Disaster Science, 2026"
 category: Crisis Behaviour and Disaster Resilience
 cv_pdf: 
 ---

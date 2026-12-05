@@ -1,0 +1,28 @@
+<!-- _includes/research_card.html -->
+<div class="col mb-4">
+  {%- if project.redirect -%}
+  <a href="{{ project.redirect }}" target="_blank" rel="noopener noreferrer">
+  {%- else -%}
+  <a href="{{ project.url | relative_url }}">
+  {%- endif %}
+    <div class="card hoverable story-card">
+      {%- if project.img and project.img != "" %}
+      <img class="card-img-top" src="{{ project.img | relative_url }}" alt="{{ project.title }}" loading="lazy">
+      {%- endif %}
+      <div class="card-body">
+        {%- if project.status and project.status != "" %}
+        <p class="story-meta">{{ project.status }}</p>
+        {%- endif %}
+        <h3 class="card-title">{{ project.title }}</h3>
+        {%- if project.description and project.description != "" %}
+        <p class="card-text">{{ project.description }}</p>
+        {%- endif %}
+        {%- if project.tags %}
+        <p class="story-tags mb-0">
+          {%- for tag in project.tags %}<span class="badge">{{ tag }}</span>{% endfor -%}
+        </p>
+        {%- endif %}
+      </div>
+    </div>
+  </a>
+</div>

@@ -21,6 +21,15 @@
   },
   "work": [
     {
+      "name": "Central European University",
+      "position": "Researcher, NET-ROL: Networks and the Rule of Law",
+      "url": "https://www.net-rol.eu/",
+      "startDate": "2026-09",
+      "endDate": "",
+      "summary": "Horizon Europe project",
+      "location": "Vienna, AT"
+    },
+    {
       "name": "Department of Network and Data Science, Central European University",
       "position": "PhD in Network Science",
       "url": "https://networkdatascience.ceu.edu/",

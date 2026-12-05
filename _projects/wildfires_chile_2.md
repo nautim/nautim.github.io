@@ -4,6 +4,7 @@ title: Use of mobile phone data to measure behavioral response to SMS evacuation
 description:
 img: 
 importance: 3
+status: "Published · International Journal of Disaster Risk Reduction, 2025"
 category: Crisis Behaviour and Disaster Resilience
 cv_pdf: 
 ---

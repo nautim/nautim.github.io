@@ -4,6 +4,7 @@ title: Evacuation patterns and socioeconomic stratification in the context of wi
 description:
 img: 
 importance: 2
+status: "Published · EPJ Data Science, 2025"
 category: Crisis Behaviour and Disaster Resilience
 cv_pdf: 
 ---
