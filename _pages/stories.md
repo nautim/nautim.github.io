@@ -18,7 +18,7 @@ display_categories: [Data Journalism, Explorations]
 
 <div class="cv">
   <div class="card mt-3 p-3">
-    <h3 class="card-title font-weight-medium">{{ "Me as a Storyteller"}}</h3>
+    <h3 class="card-title font-weight-medium">{{ "Me as a Data Journalist"}}</h3>
     {% include resume/measstoryteller.html %}
   </div>
 </div>
