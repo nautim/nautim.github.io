@@ -24,4 +24,4 @@ highlighting the need for targeted alerts, socioeconomically calibrated messagin
 during crises.
 
 
-Published in International Journal of Disaster Risk Reduction: [https://link.springer.com/article/10.1140/epjds/s13688-025-00540-2](https://www.sciencedirect.com/science/article/pii/S2212420925007435)
+Published in International Journal of Disaster Risk Reduction: [https://www.sciencedirect.com/science/article/pii/S2212420925007435](https://www.sciencedirect.com/science/article/pii/S2212420925007435)

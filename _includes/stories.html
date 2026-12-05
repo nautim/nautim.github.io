@@ -1,0 +1,26 @@
+<!-- _includes/stories.html -->
+<div class="col mb-4">
+  {%- if story.redirect -%}
+  <a href="{{ story.redirect }}" target="_blank" rel="noopener noreferrer">
+  {%- else -%}
+  <a href="{{ story.url | relative_url }}">
+  {%- endif %}
+    <div class="card hoverable story-card">
+      {%- if story.img %}
+      <img class="card-img-top" src="{{ story.img | relative_url }}" alt="{{ story.title }}" loading="lazy">
+      {%- endif %}
+      <div class="card-body">
+        <p class="story-meta">
+          {{ story.date | date: "%B %Y" }}{% if story.outlet %} · {{ story.outlet }}{% endif %}
+        </p>
+        <h3 class="card-title">{{ story.title }}</h3>
+        <p class="card-text">{{ story.description }}</p>
+        {%- if story.tags %}
+        <p class="story-tags mb-0">
+          {%- for tag in story.tags %}<span class="badge">{{ tag }}</span>{% endfor -%}
+        </p>
+        {%- endif %}
+      </div>
+    </div>
+  </a>
+</div>

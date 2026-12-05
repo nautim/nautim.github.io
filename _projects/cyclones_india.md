@@ -26,4 +26,4 @@ mobility networks further reveal immediate intra-community relocations dominatin
 recovery. Findings show that mobile app location data can complement traditional disaster statistics and inform inclusive, evidence-based 
 risk reduction policies in cyclone-prone regions.
 
-Under Review.
+Published in Progress in Disaster Science: [https://doi.org/10.1016/j.pdisas.2026.100615](https://doi.org/10.1016/j.pdisas.2026.100615)
