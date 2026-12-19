@@ -21,7 +21,7 @@ display_categories: [Data Journalism, Explorations]
   {%- assign stories = all_stories | where: "category", category -%}
   {%- if stories.size > 0 %}
 <h2 class="category stories-category">{{ category }}</h2>
-<div class="row row-cols-1 row-cols-md-2">
+<div class="row row-cols-1">
   {%- for story in stories -%}
     {% include stories.html %}
   {%- endfor %}
